@@ -1,0 +1,25 @@
+# Arquivos compilados LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+*.xdv
+*.bcf
+*.run.xml
+
+# PDFs gerados (opcional)
+*.pdf
+
+# Arquivos temporários do TeXStudio
+*.bak
+*.backup
